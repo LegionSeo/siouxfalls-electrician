@@ -11,6 +11,7 @@ import { SITE } from './src/config/site';
  * These stamps are the lastmod from before a later edit to that shared file.
  * The Nov 16 values are the EV and emergency refresh.
  * The Nov 23 values are the lighting, smoke and CO, and panel copy refresh.
+ * The Dec 2 value is the generator transfer switch cost FAQ.
  * Pages omitted here pick up git lastmod.
  */
 const pinnedServiceLastmod: Record<string, string> = {
@@ -20,7 +21,7 @@ const pinnedServiceLastmod: Record<string, string> = {
   '/services/panel-upgrades': '2026-11-23',
   '/services/circuit-breaker-panel-repair': '2026-11-23',
   '/services/wiring-rewiring': '2026-11-11T15:22:47+00:00',
-  '/services/generator-installation': '2026-11-11T15:22:47+00:00',
+  '/services/generator-installation': '2026-12-02',
   '/services/ev-charger-installation': '2026-11-16T15:38:42+00:00',
   '/services/lighting-installation': '2026-11-23',
   '/services/ceiling-fan-installation': '2026-11-11T15:22:47+00:00',
