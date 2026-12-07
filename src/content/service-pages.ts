@@ -309,6 +309,10 @@ export const servicePages: ServicePage[] = [
         a: 'Yes, when the panel is in sound condition and the new breaker is the type that panel is made to hold. A burned bus, a rusted enclosure, or a breaker that will not stay seated is not a one-breaker repair.',
       },
       {
+        q: 'Can a circuit breaker be repaired, or does it have to be replaced, and what drives the cost?',
+        a: 'Circuit breakers are replaced, not repaired. Cost depends on breaker type (standard, GFCI, or AFCI), the panel brand and condition, and whether the fault is in the wiring. See the [electrical cost calculator](/tools/electrical-cost-calculator), then call so we can look at the panel.',
+      },
+      {
         q: 'When is panel replacement a repair, and when is it an upgrade?',
         a: 'Replacing a damaged panel at the same service size is a repair. A larger service, a fuse box changed so you can add circuits, or space for an EV charger or a shop is a panel upgrade. The visit names which one matches the panel in front of us. See [typical panel upgrade costs](/services/panel-upgrades#upgrade-200-amp).',
       },
@@ -456,6 +460,7 @@ export const servicePages: ServicePage[] = [
     visit: 'Say where the car parks, and send a photo of the panel plus the charger label if you already bought one. The visit measures the run and checks spare capacity. If the panel cannot feed the charger, the job stops at a panel upgrade instead of treating the charger as ready. If it can, the notes list the breaker, the wire path, and any trench or wall opening. The unit is mounted and tested. The breaker is labeled with the parking spot it serves.',
     faqs: [
       { q: 'Can every panel take a Level 2 charger?', a: 'No. The panel needs space and spare capacity. Some houses need a panel upgrade first. The visit says which one is true before the charger is sold as ready.' },
+      { q: 'What circuit does a Level 2 home charger need?', a: 'A Level 2 home charger needs its own 240 volt circuit. The breaker is usually 40 to 60 amps, sized to the charger nameplate, after a panel capacity check. If the panel lacks space or spare capacity, see [panel upgrades](/services/panel-upgrades).' },
       { q: 'Do you install a charger I already bought?', a: 'Yes, if the unit is meant for a home circuit and the nameplate matches the wire and breaker. Bring the manual or a photo of the label.' },
       { q: 'Is a permit part of an EV circuit?', a: 'Often yes for a new 240-volt circuit. The visit names the city office when the job is inside a town that issues its own permits.' },
       { q: 'Can the charger be outside?', a: 'Yes, with a weather-rated unit and a mount that keeps the cord off the ground. The parking spot decides the route of the conduit.' },
