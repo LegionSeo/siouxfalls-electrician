@@ -1,0 +1,114 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://www.siouxfalls-electrician.com/guides/home-electrical-inspection-sioux-falls#article",
+    "headline": "Home Electrical Inspection in Sioux Falls: What It Covers and Who Does It",
+    "description": "Home electrical inspection in Sioux Falls: city permit inspections vs home inspectors vs an electrician's check, what gets looked at, and (605) 250-4838.",
+    "url": "https://www.siouxfalls-electrician.com/guides/home-electrical-inspection-sioux-falls",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.siouxfalls-electrician.com/guides/home-electrical-inspection-sioux-falls"
+    },
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.siouxfalls-electrician.com/logo.png"
+      }
+    },
+    "about": "Home electrical inspections in Sioux Falls, South Dakota: permit inspections, home inspections and private electrician checks",
+    "keywords": "home electrical inspection, Sioux Falls, electrical inspection checklist, what does an electrical inspection include, electrical inspection Sioux Falls, city electrical inspector, home inspection electrical panel",
+    "spatialCoverage": {
+      "@type": "City",
+      "name": "Sioux Falls",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "South Dakota"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.siouxfalls-electrician.com/guides/home-electrical-inspection-sioux-falls#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is a home inspection the same as an electrical inspection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A home inspector looks at the visible electrical system along with the rest of the house and samples a few devices. A permit inspection checks new work against code. An electrician's check goes deeper on the panel and wiring you can see."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who does electrical inspections in Sioux Falls?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Inside city limits, electrical inspectors from the City's Planning and Building Services inspect permitted work. In towns such as Brandon, Harrisburg and Tea, South Dakota Electrical Commission inspectors do it. Private checks are done by electricians and home inspectors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a permit for electrical work in Sioux Falls?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually. The City's homeowner guide says a permit is needed before altering an electrical system, with an allowance of up to four openings a year, and always for a new service panel or for connecting appliances like a furnace or air conditioner."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does an electrical inspection test smoke alarms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always. The American Society of Home Inspectors standard asks inspectors to note whether smoke and carbon monoxide alarms are present but does not require testing them. Press the test button yourself and ask your electrician to check any hardwired alarms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I fix first after an inspection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start with anything showing heat, scorching, sparking or buzzing, plus missing panel covers and open junction boxes. Missing GFCI protection near water comes next. Planned upgrades, like a bigger panel or rewiring, can be scheduled after the safety items."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.siouxfalls-electrician.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://www.siouxfalls-electrician.com/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Home Electrical Inspection in Sioux Falls: What It Covers and Who Does It",
+        "item": "https://www.siouxfalls-electrician.com/guides/home-electrical-inspection-sioux-falls"
+      }
+    ]
+  }
+]
