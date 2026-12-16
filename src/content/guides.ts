@@ -1,4 +1,6 @@
+import canlessSchema from './guides/canless-vs-can-recessed-lighting.schema.json';
 import flickerSchema from './guides/lights-flickering-in-house.schema.json';
+import inspectionSchema from './guides/home-electrical-inspection-sioux-falls.schema.json';
 import outletSchema from './guides/outlet-not-working.schema.json';
 import surgeSchema from './guides/is-whole-house-surge-protector-worth-it.schema.json';
 
@@ -63,5 +65,29 @@ export const guides: Guide[] = [
     dateLabel: 'November 18, 2026',
     dateModified: '2026-11-18',
     schema: surgeSchema as Record<string, unknown>[],
+  },
+  {
+    slug: 'canless-vs-can-recessed-lighting',
+    title: 'Canless vs Can Recessed Lighting | Sioux Falls Guide',
+    h1: 'Canless vs Can Recessed Lighting for Sioux Falls Homes',
+    description:
+      'Canless vs can recessed lighting in Sioux Falls: how each works, which fits your ceiling, why IC and airtight labels matter in winter, and (605) 250-4838.',
+    summary: 'How canless and can recessed lights differ, which ceiling each one fits, and why IC and airtight labels matter in winter.',
+    datePublished: '2026-12-09',
+    dateLabel: 'December 9, 2026',
+    dateModified: '2026-12-09',
+    schema: canlessSchema as Record<string, unknown>[],
+  },
+  {
+    slug: 'home-electrical-inspection-sioux-falls',
+    title: 'Home Electrical Inspection: What It Covers | Sioux Falls',
+    h1: 'Home Electrical Inspection in Sioux Falls: What It Covers and Who Does It',
+    description:
+      "Home electrical inspection in Sioux Falls: city permit inspections vs home inspectors vs an electrician's check, what gets looked at, and (605) 250-4838.",
+    summary: "How a city permit inspection, a home inspector's check, and an electrician's look differ, and what each one covers.",
+    datePublished: '2026-12-16',
+    dateLabel: 'December 16, 2026',
+    dateModified: '2026-12-16',
+    schema: inspectionSchema as Record<string, unknown>[],
   },
 ];

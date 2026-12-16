@@ -1,0 +1,114 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://www.siouxfalls-electrician.com/guides/canless-vs-can-recessed-lighting#article",
+    "headline": "Canless vs Can Recessed Lighting for Sioux Falls Homes",
+    "description": "Canless vs can recessed lighting in Sioux Falls: how each works, which fits your ceiling, why IC and airtight labels matter in winter, and (605) 250-4838.",
+    "url": "https://www.siouxfalls-electrician.com/guides/canless-vs-can-recessed-lighting",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.siouxfalls-electrician.com/guides/canless-vs-can-recessed-lighting"
+    },
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.siouxfalls-electrician.com/logo.png"
+      }
+    },
+    "about": "Canless and can recessed lighting for Sioux Falls, South Dakota homes",
+    "keywords": "canless vs can recessed lighting, Sioux Falls, canless recessed lighting, can lights vs canless, pot lighting installation, recessed lighting installation, replace can lights with canless, IC rated recessed lights",
+    "spatialCoverage": {
+      "@type": "City",
+      "name": "Sioux Falls",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "South Dakota"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.siouxfalls-electrician.com/guides/canless-vs-can-recessed-lighting#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are canless recessed lights better than can lights?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Neither wins every time. Canless lights fit shallow or crowded ceilings and go in through a small hole. Can lights let you change trims and bulbs later and offer deeper glare control. Your ceiling and how you use the room decide it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can canless lights touch insulation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only if the label says Type IC. Many canless fixtures are rated for insulation contact, but being thin does not make a light IC rated. Check the label before insulation goes back over it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I replace old can lights with canless lights?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often, yes. The old housing comes out and a canless fixture goes in the hole, sometimes with a trim ring to cover a bigger opening. An electrician checks the wiring and the circuit first."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between pot lights and recessed lights?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is none. Pot light is another name for a recessed light, from the pot shaped metal housing older recessed lights used. Canless lights are recessed lights without that housing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do my new LED recessed lights flicker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually the dimmer does not match the LED lights. Many older dimmers were made for incandescent bulbs. A dimmer listed as compatible with your fixtures normally fixes it. If the flicker continues, have the wiring checked."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.siouxfalls-electrician.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://www.siouxfalls-electrician.com/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Canless vs Can Recessed Lighting for Sioux Falls Homes",
+        "item": "https://www.siouxfalls-electrician.com/guides/canless-vs-can-recessed-lighting"
+      }
+    ]
+  }
+]

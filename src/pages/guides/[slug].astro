@@ -19,7 +19,12 @@ const body = bodies[`../../content/guides/${guide.slug}.md`];
 const Content = body.Content;
 const ctaPhoto = pagePhoto('hero-about', 'Electrical contractor van parked in a residential driveway, side door open, no people');
 // Keep these posts' apostrophes and quotes as written so the visible FAQs match the JSON-LD.
-const exactQuoteSlugs = new Set(['lights-flickering-in-house', 'is-whole-house-surge-protector-worth-it']);
+const exactQuoteSlugs = new Set([
+  'lights-flickering-in-house',
+  'is-whole-house-surge-protector-worth-it',
+  'canless-vs-can-recessed-lighting',
+  'home-electrical-inspection-sioux-falls',
+]);
 const exactHtml = exactQuoteSlugs.has(guide.slug)
   ? (await body.compiledContent())
       .replaceAll('\u2018', "'")

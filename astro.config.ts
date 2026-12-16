@@ -36,11 +36,17 @@ const pinnedServiceLastmod: Record<string, string> = {
 /**
  * Guide posts share src/pages/guides/[slug].astro.
  * These stamps stay at the Nov 11, 2026 lastmod so a shared template edit does not move them.
+ * The surge guide stays at its Nov 18, 2026 commit so a shared template edit does not move it.
+ * Canless lighting is 2026-12-09. The inspection guide and the guides index are 2026-12-16.
  * A guide omitted here uses the latest git date of its markdown, schema, and the shared template.
  */
 const pinnedGuideLastmod: Record<string, string> = {
+  '/guides': '2026-12-16',
   '/guides/outlet-not-working': '2026-11-11T15:22:47+00:00',
   '/guides/lights-flickering-in-house': '2026-11-11T15:22:47+00:00',
+  '/guides/is-whole-house-surge-protector-worth-it': '2026-11-18T15:06:41+00:00',
+  '/guides/canless-vs-can-recessed-lighting': '2026-12-09',
+  '/guides/home-electrical-inspection-sioux-falls': '2026-12-16',
 };
 
 function gitLastmod(pathname: string): string | undefined {
