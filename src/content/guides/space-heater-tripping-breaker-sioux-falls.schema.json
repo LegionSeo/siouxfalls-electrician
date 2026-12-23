@@ -1,0 +1,114 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://www.siouxfalls-electrician.com/guides/space-heater-tripping-breaker-sioux-falls#article",
+    "headline": "Space Heater Tripping the Breaker? What to Check in Sioux Falls",
+    "description": "Space heater tripping the breaker in Sioux Falls? Why it happens, overload vs fault, safe steps to try, and when to call Sioux Falls Electricians.",
+    "url": "https://www.siouxfalls-electrician.com/guides/space-heater-tripping-breaker-sioux-falls",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.siouxfalls-electrician.com/guides/space-heater-tripping-breaker-sioux-falls"
+    },
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.siouxfalls-electrician.com/logo.png"
+      }
+    },
+    "about": "Why a space heater trips a circuit breaker and what to check in a Sioux Falls, South Dakota home",
+    "keywords": "space heater tripping breaker, Sioux Falls, space heater keeps tripping breaker, why does my space heater keep tripping the breaker, space heater trips breaker after a few minutes, portable heater tripping breaker, breaker keeps tripping",
+    "spatialCoverage": {
+      "@type": "City",
+      "name": "Sioux Falls",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "South Dakota"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.siouxfalls-electrician.com/guides/space-heater-tripping-breaker-sioux-falls#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does my space heater keep tripping the breaker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually because the circuit is overloaded. A 1,500 watt heater draws about 12.5 amps, at or above the continuous limit of a 15 amp circuit, and other loads add to it. A worn outlet, a faulty heater or a GFCI or AFCI trip can also be the cause."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I plug a space heater into an extension cord or power strip?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A heater's steady, heavy load can overheat an extension cord or power strip, even if the breaker never trips. Plug the heater directly into a wall outlet that holds the plug snugly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it okay to keep resetting a breaker that trips?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reset it once after unplugging the heater. If it trips again, leave it off and find out why. Repeated resets can hide an overload, a short or a failing breaker, and the breaker is there to keep the wiring from overheating."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I replace a 15 amp breaker with a 20 amp breaker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The breaker is matched to the wire size in the circuit. A larger breaker can let the wire carry more current than it is rated for and overheat. Reduce the load or have a new circuit installed instead."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can an electrician add a circuit just for a space heater?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A dedicated circuit is a common fix for a room that needs extra heat every winter, such as a basement or home office. An electrician can check the existing circuits and the panel to see what fits."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.siouxfalls-electrician.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://www.siouxfalls-electrician.com/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Space Heater Tripping the Breaker? What to Check in Sioux Falls",
+        "item": "https://www.siouxfalls-electrician.com/guides/space-heater-tripping-breaker-sioux-falls"
+      }
+    ]
+  }
+]
