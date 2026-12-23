@@ -2,6 +2,7 @@ import canlessSchema from './guides/canless-vs-can-recessed-lighting.schema.json
 import flickerSchema from './guides/lights-flickering-in-house.schema.json';
 import inspectionSchema from './guides/home-electrical-inspection-sioux-falls.schema.json';
 import outletSchema from './guides/outlet-not-working.schema.json';
+import spaceHeaterSchema from './guides/space-heater-tripping-breaker-sioux-falls.schema.json';
 import surgeSchema from './guides/is-whole-house-surge-protector-worth-it.schema.json';
 
 export interface Guide {
@@ -89,5 +90,17 @@ export const guides: Guide[] = [
     dateLabel: 'December 16, 2026',
     dateModified: '2026-12-16',
     schema: inspectionSchema as Record<string, unknown>[],
+  },
+  {
+    slug: 'space-heater-tripping-breaker-sioux-falls',
+    title: 'Space Heater Tripping Breaker? Sioux Falls Winter Guide',
+    h1: 'Space Heater Tripping the Breaker? What to Check in Sioux Falls',
+    description:
+      'Space heater tripping the breaker in Sioux Falls? Why it happens, overload vs fault, safe steps to try, and when to call Sioux Falls Electricians.',
+    summary: 'Why a space heater trips the breaker, how to tell overload from a fault, and when to call.',
+    datePublished: '2026-12-23',
+    dateLabel: 'December 23, 2026',
+    dateModified: '2026-12-23',
+    schema: spaceHeaterSchema as Record<string, unknown>[],
   },
 ];
