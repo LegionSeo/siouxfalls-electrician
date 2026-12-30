@@ -1,0 +1,114 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://www.siouxfalls-electrician.com/guides/half-my-house-has-no-power-sioux-falls#article",
+    "headline": "Half My House Has No Power? What to Do in Sioux Falls",
+    "description": "Half my house has no power in Sioux Falls: common causes, safe checks to make, and when to call your utility or an electrician first.",
+    "url": "https://www.siouxfalls-electrician.com/guides/half-my-house-has-no-power-sioux-falls",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.siouxfalls-electrician.com/guides/half-my-house-has-no-power-sioux-falls"
+    },
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.siouxfalls-electrician.com/#business",
+      "name": "Sioux Falls Electricians",
+      "url": "https://www.siouxfalls-electrician.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.siouxfalls-electrician.com/logo.png"
+      }
+    },
+    "about": "What causes half a house to lose power and what to do in Sioux Falls, South Dakota",
+    "keywords": "half my house has no power, Sioux Falls, partial power outage, why does half my house have no power, half my house has no power but no breaker tripped, power out in part of house, lost leg of power",
+    "spatialCoverage": {
+      "@type": "City",
+      "name": "Sioux Falls",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "South Dakota"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.siouxfalls-electrician.com/guides/half-my-house-has-no-power-sioux-falls#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does half my house have no power but no breaker is tripped?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Power may have stopped before the breaker, or a wiring connection may have failed further along. Neither always trips a breaker. If several rooms are affected, report a partial outage to your utility."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it dangerous if only half my house has power?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It can be. A simple tripped breaker is common, but a loose neutral or damaged connection can damage appliances or start a fire. Treat burning smells, buzzing, sparks, or unusually bright or dim lights as urgent."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I call the power company or an electrician first?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call the power company first when several unrelated rooms lose power or neighbors are affected. Call an electrician when the problem is limited to one circuit, or when the utility says the fault is on your side."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use the outlets that still work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Limit use until you know the cause, and avoid running large appliances. Stop using everything you can safely switch off if lights are unusually bright or dim, or if you notice heat, buzzing or a burning smell."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does losing power to half the house mean I need a new panel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The cause could be a utility fault, a single breaker, a GFCI or a loose connection. An electrician should find the cause before recommending any panel replacement."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.siouxfalls-electrician.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://www.siouxfalls-electrician.com/guides"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Half My House Has No Power? What to Do in Sioux Falls",
+        "item": "https://www.siouxfalls-electrician.com/guides/half-my-house-has-no-power-sioux-falls"
+      }
+    ]
+  }
+]
