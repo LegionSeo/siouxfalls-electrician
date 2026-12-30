@@ -1,5 +1,6 @@
 import canlessSchema from './guides/canless-vs-can-recessed-lighting.schema.json';
 import flickerSchema from './guides/lights-flickering-in-house.schema.json';
+import halfHouseSchema from './guides/half-my-house-has-no-power-sioux-falls.schema.json';
 import inspectionSchema from './guides/home-electrical-inspection-sioux-falls.schema.json';
 import outletSchema from './guides/outlet-not-working.schema.json';
 import spaceHeaterSchema from './guides/space-heater-tripping-breaker-sioux-falls.schema.json';
@@ -102,5 +103,17 @@ export const guides: Guide[] = [
     dateLabel: 'December 23, 2026',
     dateModified: '2026-12-23',
     schema: spaceHeaterSchema as Record<string, unknown>[],
+  },
+  {
+    slug: 'half-my-house-has-no-power-sioux-falls',
+    title: 'Half My House Has No Power: Sioux Falls Safety Guide',
+    h1: 'Half My House Has No Power? What to Do in Sioux Falls',
+    description:
+      'Half my house has no power in Sioux Falls: common causes, safe checks to make, and when to call your utility or an electrician first.',
+    summary: 'Common causes of partial power loss, safe checks to make, and when to call your utility or an electrician.',
+    datePublished: '2026-12-30',
+    dateLabel: 'December 30, 2026',
+    dateModified: '2026-12-30',
+    schema: halfHouseSchema as Record<string, unknown>[],
   },
 ];
